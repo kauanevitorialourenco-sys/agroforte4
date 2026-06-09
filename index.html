@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agrinho - Agro Forte, Futuro Sustentável</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:#f1fff1;
+color:#1b1b1b;
+}
+
+header{
+background:linear-gradient(135deg,#1b5e20,#43a047);
+color:white;
+text-align:center;
+padding:40px;
+}
+
+header h1{
+margin:0;
+font-size:2.5em;
+}
+
+nav{
+background:#2e7d32;
+text-align:center;
+padding:10px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:10px;
+font-weight:bold;
+}
+
+section{
+max-width:900px;
+margin:auto;
+padding:25px;
+}
+
+h2{
+color:#1b5e20;
+border-left:6px solid #2e7d32;
+padding-left:10px;
+}
+
+.card{
+background:white;
+padding:20px;
+margin:15px 0;
+border-radius:12px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+line-height:1.6;
+}
+
+footer{
+background:#1b5e20;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
+
+/* personagem */
+#bot{
+position:fixed;
+bottom:15px;
+right:15px;
+width:220px;
+background:white;
+padding:12px;
+border-radius:12px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+button{
+background:#2e7d32;
+color:white;
+border:none;
+padding:8px 12px;
+border-radius:8px;
+cursor:pointer;
+margin-top:5px;
+}
+
+button:hover{
+background:#1b5e20;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🌱 Agrinho 2026</h1>
+<p>Agro Forte, Futuro Sustentável</p>
+</header>
+
+<nav>
+<a href="#agro">Agro</a>
+<a href="#faep">FAEP</a>
+<a href="#ambiente">Meio Ambiente</a>
+<a href="#toxicos">Agrotóxicos</a>
+</nav>
+
+<section>
+
+<h2>🌾 Introdução</h2>
+
+<div class="card">
+O Agrinho é um projeto que busca aproximar o conhecimento do campo com a vida das pessoas,
+mostrando a importância da agricultura para a sociedade e para o desenvolvimento sustentável.
+Ele incentiva estudantes a refletirem sobre o equilíbrio entre produção de alimentos e preservação ambiental.
+</div>
+
+<h2 id="agro">🚜 O Agronegócio</h2>
+
+<div class="card">
+O agronegócio é responsável por grande parte dos alimentos consumidos no Brasil e no mundo.
+Ele envolve plantio, colheita, transporte, tecnologia e distribuição.
+Quando feito de forma responsável, garante alimento para milhões de pessoas e gera empregos.
+</div>
+
+<div class="card">
+A tecnologia no campo cresceu muito nos últimos anos.
+Hoje são usados drones, máquinas modernas e sistemas de irrigação inteligente,
+que ajudam a produzir mais alimentos usando menos recursos naturais.
+</div>
+
+<h2 id="faep">🏢 FAEP</h2>
+
+<div class="card">
+A FAEP (Federação da Agricultura do Estado do Paraná) representa os produtores rurais e fortalece o agronegócio.
+Ela oferece apoio técnico, educação e projetos que incentivam o desenvolvimento sustentável no campo.
+</div>
+
+<div class="card">
+Um dos projetos mais importantes ligados à FAEP é o Agrinho, que leva educação ambiental para escolas,
+mostrando a importância do campo para a cidade e da cidade para o campo.
+</div>
+
+<h2 id="ambiente">🌳 Meio Ambiente</h2>
+
+<div class="card">
+A preservação ambiental é essencial para o futuro do planeta.
+O uso consciente da água, a proteção das florestas e o cuidado com o solo ajudam a manter o equilíbrio da natureza.
+</div>
+
+<div class="card">
+A agricultura sustentável busca produzir alimentos sem destruir o meio ambiente,
+utilizando técnicas como rotação de culturas, adubação natural e controle biológico de pragas.
+</div>
+
+<h2 id="toxicos">☠️ Agrotóxicos</h2>
+
+<div class="card">
+Os agrotóxicos são utilizados para proteger plantações contra pragas e doenças.
+Eles podem aumentar a produção agrícola, mas precisam ser usados com cuidado e responsabilidade.
+</div>
+
+<div class="card">
+Quando usados de forma incorreta, podem causar impactos negativos no solo, na água e na saúde das pessoas.
+Por isso, é importante seguir orientação técnica e buscar alternativas sustentáveis sempre que possível.
+</div>
+
+</section>
+
+<footer>
+🌱 Projeto Agrinho - Agro Forte, Futuro Sustentável
+</footer>
+
+<!-- PERSONAGEM -->
+<div id="bot">
+<p>🤖 Olá! Eu sou seu guia!</p>
+<p id="fala">Clique para aprender mais</p>
+<button onclick="falar()">Falar</button>
+</div>
+
+<script>
+
+function falar(){
+
+let mensagens = [
+"O agro é essencial para o mundo!",
+"A FAEP apoia o produtor rural!",
+"Preservar o meio ambiente é proteger o futuro!",
+"A agricultura sustentável é o caminho certo!"
+];
+
+document.getElementById("fala").innerHTML =
+mensagens[Math.floor(Math.random()*mensagens.length)];
+}
+
+</script>
+
+</body>
+</html>
